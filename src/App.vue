@@ -5,7 +5,7 @@ import TimezoneGrid from './components/TimezoneGrid.vue'
 <template>
   <div class="app-container">
     <header class="app-header">
-      <h1>全球时区展示</h1>
+      <h1>天时区展示</h1>
       <p>实时显示全球主要时区的当前时间</p>
     </header>
     <main>
